@@ -10,7 +10,7 @@ import javax.swing.JOptionPane;
  */
 public class BangunDatar {
 
-    private static double luasPP;
+   
 
     /**
      * @param args the command line arguments
@@ -26,13 +26,8 @@ public class BangunDatar {
         int menu = Integer.parseInt(pilihan);
         
         switch(menu){
-           /* case 1:
-                String sisiStr = JOptionPane.showInputDialog(null,"masukkan sisi persegi panjang  :");
-                double sisi = Double.parseDouble(sisiStr);
-                double luasPersegi = hitungluasPersegi(sisi);
-                tampilkanHasil("persegi",luasPersegi);
-                break;*/
-            case 2:
+           
+            case 1:
                 String pStr = JOptionPane.showInputDialog("masukkan panjang  :");
                 String lStr = JOptionPane.showInputDialog("masukkan lebar  :");
                 double p = Double.parseDouble(pStr);
@@ -41,7 +36,7 @@ public class BangunDatar {
                 tampilkanHasil("persegi panjang",luaspp);
                 break;
                 
-            case 3:
+            case 2:
                 String alasStr = JOptionPane.showInputDialog("masukkan alas segitiga :");
                 String tinggiStr = JOptionPane.showInputDialog("masukkan tinggi segitiga  :");
                 double alas = Double.parseDouble(alasStr);
@@ -50,7 +45,7 @@ public class BangunDatar {
                 tampilkanHasil("segitiga",luasSegitiga);
                 break;
                 
-            case 4:
+            case 3:
                 String rStr = JOptionPane.showInputDialog("masukkan jari jari lingkaran");
                 double r = Double.parseDouble(rStr);
                 double luasLingkaran = hitungLuasLingkaran(r);
